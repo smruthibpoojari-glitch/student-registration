@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Successful</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<div class="success-box">
+    <h1>Registration Successful!</h1>
+    <p><strong>Name:</strong> <span id="name"></span></p>
+    <p><strong>Email:</strong> <span id="email"></span></p>
+    <p><strong>Gender:</strong> <span id="gender"></span></p>
+    <p><strong>Date of Birth:</strong> <span id="dob"></span></p>
+    <p><strong>Department:</strong> <span id="department"></span></p>
+    <p><strong>Address:</strong> <span id="address"></span></p>
+    <p><strong>Phone:</strong> <span id="phone"></span></p>
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+
+document.getElementById("name").textContent = params.get("name");
+document.getElementById("email").textContent = params.get("email");
+document.getElementById("gender").textContent = params.get("gender");
+document.getElementById("dob").textContent = params.get("dob");
+document.getElementById("department").textContent = params.get("department");
+document.getElementById("address").textContent = params.get("address");
+document.getElementById("phone").textContent = params.get("phone");
+</script>
+
+</body>
+</html>
